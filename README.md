@@ -15,7 +15,7 @@ Shared assets and profile content for the codesthings.com projects. It changes o
 | Profile photo (`images/profile/`) | cv, base-website |
 | Profile content (`profiles/`) | none; text to paste into each platform |
 
-Most of this is still to come. Only `sync/` exists so far, and `profiles/` is coming next.
+Most of this is still to come. So far `sync/`, `profiles/`, `scripts/` and `icons/` exist.
 
 ## How a consumer syncs
 
