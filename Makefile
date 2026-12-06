@@ -1,4 +1,4 @@
-.PHONY: linkedin github exports icons
+.PHONY: linkedin github exports icons logo
 
 linkedin:
 	node scripts/linkedin-experience.js
@@ -13,3 +13,7 @@ exports:
 # Rebuild icons/dist from icons/svg
 icons:
 	node icons/build.js
+
+# Rebuild logo/logo.ejs, logo/svg and logo/_dist from logo/src
+logo:
+	node logo/build.js
